@@ -1,0 +1,4 @@
+{
+  "signature": "woI24x6UEIR/fEPdwNChe6bTHisqzZOTcH8TzekkiFaYUoAnByGfSnFDKN66KhI15UEl/q27Yy5la6ciruCf+MxIghb03ojhmRO8+M8WEbvjy66cZYAHWJghQUIcwHdni+s6YhfmFhPcjAuY2KDf1Lj8h/fdqF8zdN4R+uJQS2x3AazfLYkm3w53fiLd+4w5fQfdOff6wf/SlywKdvYvxynwaISwb5qwGG6dPkhtnzB0BlLYZl416ohZtke+7PZ/IwEumZkYTjAYEB5PCtvMq1quD41iskLkAtZg62vyMpg5Nn1WYC65XejF9sl5VIAPLqewKfAdsf2rtTRWoIconlQpCwnK2zbQFBtTbud3mIq6HB5znVAmW9OnU1aqD5tPPQNbH6eMRPwwRbSF7SL3qpd/tiihyPwZJy2a/rALMYpuw/nX5s4qRJynu1S49boFqEF91A1FGqEvYsP3xPT4XLlGYhauBexF9s1zQjysMHbHo6A+GsNeVecDHgz4M/oI",
+  "signed": "{\"notes\":\"新增应用内在线更新，可在「设置 → 关于」检查新版。\\n支持自动检查、更新日志、下载进度和签名校验。\\n安装时直接覆盖旧版，保留饮水记录、收藏和设置。\",\"size\":2683821,\"sha256\":\"a712d54d5c1fb40610c5f265db1fa586d297dc5a91884e2dc728b0addfa07487\",\"packageName\":\"com.tsc.workbench\",\"versionName\":\"2.0.1\",\"versionCode\":3}"
+}
